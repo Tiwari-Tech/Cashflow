@@ -1,0 +1,4 @@
+project_id = "qwfzhzifinlqcwepszbb"
+
+[functions.generate-insights]
+verify_jwt = true
